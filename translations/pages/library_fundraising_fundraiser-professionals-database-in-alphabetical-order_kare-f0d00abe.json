@@ -1,22 +1,22 @@
 {
-  "content_hash": "9ee54b4fc8f00499514487ca9399049f303ddc6b6418c8f012ab0e0644b9abac",
+  "content_hash": "5e686b80ca9c76fcbc550be23af7f780219264a73fdcee050cb0ff4cab91e4d2",
   "notion": {
     "page_id": null,
     "synced_at": null,
     "synced_hash": null
   },
   "review": {
-    "status": "fixed",
-    "reviewed_at": "2026-09-24T19:15:37.310004+00:00",
-    "reviewer": "claude",
-    "notes": "fixed name transliteration ホイルランド→ホイランド for \"Hoyland\"; fixed inconsistent terminology in tags (募金活動/募金戦略 → established 資金調達 terminology used throughout the rest of the site)"
+    "notes": "",
+    "reviewed_at": null,
+    "reviewer": null,
+    "status": "unreviewed"
   },
   "schema_version": 6,
   "source_markdown": "# Karen Hoyland\n\nTagsFirst-time fundraisersExperienced fundraisersCan discuss any fundraising topicFundraising strategy\n\nCan help with\n\n• Fundraising strategy and audits • Monthly giving • Supporter stewardship • Major donors • Trusts and foundations • Flexible monthly support • Interim fundraising management\n\nEmail[karenjhoyland@gmail.com](mailto:mailto:karenjhoyland@gmail.com)\n",
   "source_text": "Karen Hoyland\nTagsFirst-time fundraisersExperienced fundraisersCan discuss any fundraising topicFundraising strategy\nCan help with\n• Fundraising strategy and audits • Monthly giving • Supporter stewardship • Major donors • Trusts and foundations • Flexible monthly support • Interim fundraising management\nEmailkarenjhoyland@gmail.com",
   "target_lang": "JA",
   "title": "Karen Hoyland",
-  "translated_at": "2026-09-24T05:57:09.021244+00:00",
+  "translated_at": "2026-11-29T08:27:28.835165+00:00",
   "translated_markdown": "# カレン・ホイランド\n\nタグ：初めて資金調達を行う方、経験豊富な資金調達担当者、資金調達に関するあらゆるトピックについて相談可能、資金調達戦略\n\n以下のことにお役立ていただけます\n\n• 資金調達戦略および監査 • 月額寄付 • 支援者との関係構築 • 大口寄付者 • 信託・財団 • 柔軟な月額支援 • 暫定的な資金調達管理\n\nEmail[karenjhoyland@gmail.com](mailto:mailto:karenjhoyland@gmail.com)\n",
   "translated_text": "カレン・ホイランド\nタグ：初めて資金調達を行う方、経験豊富な資金調達担当者、資金調達に関するあらゆるトピックについて相談可能、資金調達戦略\n以下のことにお役立ていただけます\n• 資金調達戦略および監査 • 月額寄付 • 支援者との関係構築 • 大口寄付者 • 信託・財団 • 柔軟な月額支援 • 暫定的な資金調達管理\nEmailkarenjhoyland@gmail.com",
   "translator": "deepl",
