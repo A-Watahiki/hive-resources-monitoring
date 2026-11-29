@@ -4,20 +4,6 @@
       "added": [],
       "changed": [
         {
-          "diff": "--- before\n+++ after\n@@ -30,5 +30,10 @@\n Blog:\n https://animalcharityevaluators.org/blog/\n-and be sure to be signed up to ACE’s newsletters.\n+LinkedIn:\n+https://www.linkedin.com/company/animal-charity-evaluators/posts/\n+EA Forum:\n+https://forum.effectivealtruism.org/users/animalcharityevaluators?from=search_autocomplete\n+And be sure to sign up for ACE’s newsletters on their website:\n+https://animalcharityevaluators.org/\n Last checked\n October 29, 2026",
-          "diff_lines_omitted": 0,
-          "title": "ACE Movement Grants",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/fundraising/ace-movement-grants"
-        }
-      ],
-      "detected_at": "2026-11-13T05:58:48.149214+00:00",
-      "removed": []
-    },
-    {
-      "added": [],
-      "changed": [
-        {
           "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n Professional development courses for fundraisers (EA Forum resource collection)\n@@ -12,4 +12,5 @@\n Format\n Resource collection\n+Cover\n Details\n A list of free online fundraising resources from Candid Learning.",
           "diff_lines_omitted": 0,
           "title": "Professional development courses for fundraisers (EA Forum resource collection)",
@@ -210,6 +196,20 @@
         }
       ],
       "detected_at": "2026-11-27T07:41:02.226041+00:00",
+      "removed": []
+    },
+    {
+      "added": [],
+      "changed": [
+        {
+          "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n Fundraiser professionals database (in alphabetical order)",
+          "diff_lines_omitted": 0,
+          "title": "Karen Hoyland",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/fundraising/fundraiser-professionals-database-in-alphabetical-order/karen-hoyland"
+        }
+      ],
+      "detected_at": "2026-11-29T06:39:32.041272+00:00",
       "removed": []
     }
   ]
