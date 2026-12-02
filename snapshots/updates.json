@@ -4,20 +4,6 @@
       "added": [],
       "changed": [
         {
-          "diff": "--- before\n+++ after\n@@ -28,4 +28,8 @@\n Incubates new farmed animal welfare nonprofits in Southeast Asia (2026 focus: layer hens and farmed fish). For people from or based in Indonesia, Vietnam, the Philippines, Thailand or Malaysia, able to work full time in English. 12-week program with stipends, then up to about $50k seed funding. The 2026 round is closed; Welfare Matters says it will likely run every two years.\n Where they post updates\n+Subscribe to their newsletter at\n+https://www.welfarematters.org/\n+; LinkedIn:\n+https://www.linkedin.com/company/welfare-matters/posts/\n Last checked\n October 29, 2026",
-          "diff_lines_omitted": 0,
-          "title": "Welfare Matters – Farmed Animal Welfare Incubator",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/fundraising/grants-and-foundations/welfare-matters-farmed-animal-welfare-incubator"
-        }
-      ],
-      "detected_at": "2026-11-17T07:23:36.248160+00:00",
-      "removed": []
-    },
-    {
-      "added": [],
-      "changed": [
-        {
           "diff": "--- before\n+++ after\n@@ -30,4 +30,13 @@\n www.knowyourelephants.com\n Paid\n+Hayley Cooper\n+Holistic career clarity (affordable rates)\n+www.wilddreamscoaching.com\n+Paid\n+Heidi Quine (The Second Question Coaching)\n+Leadership and executive coaching for purpose-driven leaders, particularly women in animal advocacy, conservation and the non-profit sector. Areas of focus include cross-cultural leadership, leadership transitions, navigating organisational change, building healthy team cultures and sustainable leadership.\n+www.thesecondquestioncoaching.com\n+Paid\n+Free\n Katie Glass\n Women and non-binary\n@@ -38,8 +47,4 @@\n www.peprglobal.org\n Free\n-Paid\n-Vadivu Govind (Inner Wealth)\n-Positive, compassionate, deep-impact leadership; workplace wellbeing\n-innerwealth.global\n Paid\n Ronan Kennedy\n@@ -52,10 +57,10 @@\n www.scarletspark.org\n Free\n-Hayley Cooper\n-Holistic career clarity (affordable rates)\n-www.wilddreamscoaching.com\n-Paid\n Sofia Balderson\n Early stage founders/leaders, new managers\n www.sofiabalderson.com\n Paid\n+Vadivu Govind (Inner Wealth)\n+Positive, compassionate, deep-impact leadership; workplace wellbeing\n+innerwealth.global\n+Paid",
           "diff_lines_omitted": 0,
           "title": "Executive coaches",
@@ -239,6 +225,79 @@
       ],
       "detected_at": "2026-12-01T15:18:14.692538+00:00",
       "removed": []
+    },
+    {
+      "added": [
+        {
+          "title": "Animal Advocacy Conference in the Caucasus (AACC)",
+          "url": "https://resources.joinhive.org/library/conferences/pro-animal-conferences-database/animal-advocacy-conference-in-the-caucasus-aacc"
+        }
+      ],
+      "changed": [
+        {
+          "diff": "--- before\n+++ after\n@@ -897,2 +897,10 @@\n From Collective Action to Sustainable Impact: Shaping the Future of Animal Welfare in Indonesia\n ”From Collective Action to Sustainable Impact: Shaping the Future of Animal Welfare in Indonesia” reminds us that true progress comes when collaboration evolves into lasting change. By uniting diverse voices and building shared responsibility, we aim to transform collective efforts into sustainable practices that secure a compassionate future for animals and communities alike.\n+Animal Advocacy Conference in the Caucasus (AACC)\n+yerkratsiner.am\n+Yerevan\n+Armenia\n+Animal Advocacy\n+Policy & Politics\n+Legal\n+First animal advocacy conference in the Caucasus (1st edition, 13 Dec 2026, American University of Armenia). A joint initiative of Yerkratsiner, Anima International, Pro Paws and the AUA Acopian Center for the Environment. Expert dialogue on animal welfare, legislative gaps and cooperation between NGOs, activists, lawyers, researchers and students. Free, registration required.",
+          "diff_lines_omitted": 0,
+          "title": "Conferences Database: Farmed Animal Advocacy",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/conferences"
+        },
+        {
+          "diff": "--- before\n+++ after\n@@ -417,2 +417,10 @@\n From Collective Action to Sustainable Impact: Shaping the Future of Animal Welfare in Indonesia\n ”From Collective Action to Sustainable Impact: Shaping the Future of Animal Welfare in Indonesia” reminds us that true progress comes when collaboration evolves into lasting change. By uniting diverse voices and building shared responsibility, we aim to transform collective efforts into sustainable practices that secure a compassionate future for animals and communities alike.\n+Animal Advocacy Conference in the Caucasus (AACC)\n+yerkratsiner.am\n+Yerevan\n+Armenia\n+Animal Advocacy\n+Policy & Politics\n+Legal\n+First animal advocacy conference in the Caucasus (1st edition, 13 Dec 2026, American University of Armenia). A joint initiative of Yerkratsiner, Anima International, Pro Paws and the AUA Acopian Center for the Environment. Expert dialogue on animal welfare, legislative gaps and cooperation between NGOs, activists, lawyers, researchers and students. Free, registration required.",
+          "diff_lines_omitted": 0,
+          "title": "Pro-Animal Conferences Database",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/conferences/pro-animal-conferences-database?v=e807a74183814721990570dfa1ee93a1"
+        },
+        {
+          "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n Chris Flood",
+          "diff_lines_omitted": 0,
+          "title": "Chris Flood",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/fundraising/chris-flood"
+        },
+        {
+          "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n Fundraiser professionals database (in alphabetical order)",
+          "diff_lines_omitted": 0,
+          "title": "Leila Abdelli",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/fundraising/fundraiser-professionals-database-in-alphabetical-order/leila-abdelli"
+        },
+        {
+          "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n Fundraising guide from Chris Flood\n@@ -12,4 +12,5 @@\n Format\n Article\n+Cover\n Details\n Strategic advice and specific funding leads for animal advocacy groups, based on the author's successful experience growing financial support for environmental justice causes.",
+          "diff_lines_omitted": 0,
+          "title": "Fundraising guide from Chris Flood",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/fundraising/fundraising-guide-from-chris-flood"
+        },
+        {
+          "diff": "--- before\n+++ after\n@@ -33,10 +33,10 @@\n • Time-sensitive policy windows\n • Organisations or projects that fall through the cracks of other animal funders\n-As of Oct 2026: the Expression of Interest form is open now; grant applications open mid-2027 (tentative). Grants about $5k–100k. Doesn't fund: vegan/reduction promotion, alternative protein, direct care (including sanctuaries and shelters), political activity, pet welfare, conservation/habitat work, or projects based in China.\n+As of Nov 2026: the Expression of Interest form is open now; grant applications open mid-2027 (they note timelines may change). They expect most grants to be about $5,000–100,000, and aim to grant about $1.2M in their first year of grantmaking (around 2027). They hope to fund projects anywhere in the world, with the probable exception of China. Their scope isn't final yet; they currently expect not to fund: promoting vegan diets or reducing meat consumption, alternative proteins, direct animal care (including sanctuaries and shelters), political activity (though they expect to be able to fund lobbying), pet welfare, or environmental conservation and habitat preservation.\n Where they post updates\n EA Forum launch post:\n https://forum.effectivealtruism.org/posts/PLgTdS4vrD4yxgwBA/announcing-blueperch-a-new-animal-welfare-fund-eois-are-open\n Last checked\n-October 29, 2026\n+November 30, 2026\n Checked by\n Megan",
+          "diff_lines_omitted": 0,
+          "title": "BluePerch",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/fundraising/grants-and-foundations/blueperch"
+        },
+        {
+          "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n NextAfter Institute\n@@ -12,4 +12,5 @@\n Format\n Course\n+Cover\n Details\n (Paid) Online fundraising courses to equip you with research-proven strategies, tactics, and skills to help you grow online donations and revenue.",
+          "diff_lines_omitted": 0,
+          "title": "NextAfter Institute",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/fundraising/nextafter-institute"
+        },
+        {
+          "diff": "--- before\n+++ after\n@@ -14,7 +14,10 @@\n Focus\n Movement building\n+Capacity building\n+Systemic change\n+Cage-free work\n Effective giving\n URL\n-https://www.navigation.org/\n+https://www.navigation.org/grants/farm-animal-welfare\n Grant size in USD (if applicable)\n Grant cycle\n@@ -22,9 +25,12 @@\n By Invitation Only\n What you need to know\n-Grant applications are by invitation only, but you can introduce yourself to the team through their “Introduce Yourself” form, which is reviewed quarterly. Rounds run Q2–Q4; most grants are funded in Q2 and Q3. Deployed $24M in 2025.\n+Grant applications are by invitation only. If your work fits their Farm Animal Welfare strategy, you can introduce yourself through their 'Introduce Yourself' form (\n+https://www.navigation.org/grants/farm-animal-welfare/introduce-yourself\n+). It is not a funding application; submissions are reviewed once a quarter, and they don't reply to every one. Three grant cycles a year: Q2 (March–June), Q3 (July–September) and Q4 (October–December), with most grants made in Q2 and Q3; they occasionally consider time-sensitive proposals outside these cycles. Funding priorities: institutional impact, movement power (including policy and electoral capacity), reaching critical audiences (youth, elites), capacity building, new funding, and innovation. Deployed $24M for farm animal welfare in 2025. Some donor guides list Navigation 'Cage-Free' and 'Europe' funds: on Navigation's site these are donation options within the Farm Animal Welfare program, and we found no separate way to apply to them (as of Nov 2026).\n Where they post updates\n Resources:\n https://www.navigation.org/resources\n Last checked\n-October 29, 2026\n+November 30, 2026\n Checked by\n+Megan",
+          "diff_lines_omitted": 0,
+          "title": "The Navigation Fund",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/fundraising/the-navigation-fund"
+        }
+      ],
+      "detected_at": "2026-12-02T20:58:41.981758+00:00",
+      "removed": [
+        {
+          "title": "Make Your Own Luck (for farmed animals): a reading list from Hive",
+          "url": "https://resources.joinhive.org/415b661e7924818690b9e6b93ffc8436"
+        }
+      ]
     }
   ]
 }
