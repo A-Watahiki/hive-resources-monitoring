@@ -3,14 +3,14 @@
   "notion": {
     "page_id": "3a2383bb-2c1b-8106-88a0-c5ef6d7c186f",
     "render_version": 5,
-    "synced_at": "2026-12-01T17:15:39.233094+00:00",
-    "synced_hash": null
+    "synced_at": "2026-12-02T22:38:56.932834+00:00",
+    "synced_hash": "f135bb152e25896bf70a2b9bf4033fc3ce1032ce0e6aa280c649193713813abd"
   },
   "review": {
-    "status": "fixed",
+    "notes": "fixed untranslated/garbled grant-size values (dropped thousand multiplier, missing separators)",
     "reviewed_at": "2026-12-01T19:10:21.000566+00:00",
     "reviewer": "claude",
-    "notes": "fixed untranslated/garbled grant-size values (dropped thousand multiplier, missing separators)"
+    "status": "fixed"
   },
   "schema_version": 6,
   "source_markdown": "# EA Animal Welfare Fund\n\nStatusActive\n\nFocusUnderfunded regionsMovement buildingCage-free workResearch\n\nURL[https://funds.effectivealtruism.org/funds/animal-welfare](https://funds.effectivealtruism.org/funds/animal-welfare)\n\nGrant size in USD (if applicable)1-10k10-25k> 25k> 100k\n\nGrant cycleYear round\n\nHow to applyOpen Application Process\n\nWhat you need to know\n\nAccepts applications on a rolling basis ([https://funds.effectivealtruism.org/apply-for-funding](https://funds.effectivealtruism.org/apply-for-funding)). Six grantmaking goals for 2026: ending cage confinement globally; aquatic animal welfare (shrimp and fish in Asia, Africa and Latin America); making humane slaughter the default (shrimp); protecting neglected species before invertebrate farming scales; wild animal suffering (pilot interventions); and building the Global South ecosystem. Grants have historically ranged from $5,000 to $200,000; they expect the average to rise to $500,000 in 2026–2027 and accept applications for $1 million or more. If your project is outside their scope but could be high-impact, they say to apply anyway or email [animalwelfare@effectivealtruismfunds.org](mailto:animalwelfare@effectivealtruismfunds.org). Cage-free request for proposals (5 Aug 2026): the priority deadline (15 Oct 2026) has passed, but applications are still reviewed on a rolling basis; grants are expected to range from $100k to $5M+, mostly $250k–2M, and applicants need a plan to reach at least 1 million hens.\n\nWhere they post updates\n\nFund page (lists updates and RFPs): [https://funds.effectivealtruism.org/funds/animal-welfare](https://funds.effectivealtruism.org/funds/animal-welfare)\n\nLast checkedNovember 30, 2026\n\nChecked byMegan\n",

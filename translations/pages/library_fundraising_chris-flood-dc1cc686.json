@@ -1,23 +1,23 @@
 {
-  "content_hash": "b84ff2f74ecdaf1207fd943f48db22d6761f97afcd227f1a52fe5cd66d6e9ac5",
+  "content_hash": "d98fe39cbb238737cc43d1a6998a6951f73c62c8120205effbbe46dca15be058",
   "notion": {
     "page_id": "3a2383bb-2c1b-8161-b800-db575c120127",
     "render_version": 5,
-    "synced_at": "2026-08-22T02:22:15.663806+00:00",
-    "synced_hash": "b84ff2f74ecdaf1207fd943f48db22d6761f97afcd227f1a52fe5cd66d6e9ac5"
+    "synced_at": "2026-12-02T22:38:44.911975+00:00",
+    "synced_hash": "d98fe39cbb238737cc43d1a6998a6951f73c62c8120205effbbe46dca15be058"
   },
   "review": {
-    "notes": "added missing separators between tag values",
-    "reviewed_at": "2026-08-21T19:04:13.440384+00:00",
-    "reviewer": "claude",
-    "status": "fixed"
+    "notes": "",
+    "reviewed_at": null,
+    "reviewer": null,
+    "status": "unreviewed"
   },
   "schema_version": 6,
   "source_markdown": "# Chris Flood\n\nTagsFirst-time fundraisersCan discuss any fundraising topicFundraising strategy\n\nCan help with\n\nCan advise individually pro-bono and on behalf of his organisation.\n\nEmail[cdflood@outlook.com](mailto:mailto:cdflood@outlook.com)\n",
   "source_text": "Chris Flood\nTagsFirst-time fundraisersCan discuss any fundraising topicFundraising strategy\nCan help with\nCan advise individually pro-bono and on behalf of his organisation.\nEmailcdflood@outlook.com",
   "target_lang": "JA",
   "title": "Chris Flood",
-  "translated_at": "2026-07-18T03:57:36.772252+00:00",
+  "translated_at": "2026-12-02T22:31:56.720409+00:00",
   "translated_markdown": "# クリス・フラッド\n\nタグ：初めて資金調達を行う方、資金調達に関するあらゆるトピックについて相談可能、資金調達戦略\n\n以下のことにお役立ていただけます\n\n個人として無償で、また所属組織を代表して助言を行うことができます。\n\nEmail[cdflood@outlook.com](mailto:mailto:cdflood@outlook.com)\n",
   "translated_text": "クリス・フラッド\nタグ：初めて資金調達を行う方、資金調達に関するあらゆるトピックについて相談可能、資金調達戦略\n以下のことにお役立ていただけます\n個人として無償で、また所属組織を代表して助言を行うことができます。\nEmailcdflood@outlook.com",
   "translator": "deepl",

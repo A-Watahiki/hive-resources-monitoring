@@ -1,25 +1,25 @@
 {
-  "content_hash": "ca32f83703bab40908ba298e76a2774d6e5cd3d52c402e0162846aa07fbc9360",
+  "content_hash": "26c4aba6535445dced19ec2e29ca89fadac42f3f15c823aacf12b211af6331e7",
   "notion": {
     "page_id": "3a2383bb-2c1b-81f3-8a34-e124f3376c4b",
     "render_version": 5,
-    "synced_at": "2026-08-25T02:24:20.109110+00:00",
-    "synced_hash": "ca32f83703bab40908ba298e76a2774d6e5cd3d52c402e0162846aa07fbc9360"
+    "synced_at": "2026-12-02T22:39:04.483838+00:00",
+    "synced_hash": "26c4aba6535445dced19ec2e29ca89fadac42f3f15c823aacf12b211af6331e7"
   },
   "review": {
-    "notes": "translated the untranslated Format field",
-    "reviewed_at": "2026-08-24T19:04:12.427392+00:00",
-    "reviewer": "claude",
-    "status": "fixed"
+    "notes": "",
+    "reviewed_at": null,
+    "reviewer": null,
+    "status": "unreviewed"
   },
   "schema_version": 6,
-  "source_markdown": "# Fundraising guide from Chris Flood\n\nFormatArticle\n\nDetails\n\nStrategic advice and specific funding leads for animal advocacy groups, based on the author's successful experience growing financial support for environmental justice causes.\n\nURL[https://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM](https://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM)\n\nURL [https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN](https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN)\n",
-  "source_text": "Fundraising guide from Chris Flood\nFormatArticle\nDetails\nStrategic advice and specific funding leads for animal advocacy groups, based on the author's successful experience growing financial support for environmental justice causes.\nURLhttps://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM\nURL https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN",
+  "source_markdown": "# Fundraising guide from Chris Flood\n\nFormatArticle\n\nCover\n\n![image](https://assets.super.so/859efb58-1a88-4b95-b922-9e137bc700aa/images/825caaaa-eb4d-491b-8eea-0d46543eb7b9/hive-cover-article.svg)\n\nDetails\n\nStrategic advice and specific funding leads for animal advocacy groups, based on the author's successful experience growing financial support for environmental justice causes.\n\nURL[https://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM](https://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM)\n\nURL [https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN](https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN)\n",
+  "source_text": "Fundraising guide from Chris Flood\nFormatArticle\nCover\nDetails\nStrategic advice and specific funding leads for animal advocacy groups, based on the author's successful experience growing financial support for environmental justice causes.\nURLhttps://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM\nURL https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN",
   "target_lang": "JA",
   "title": "Fundraising guide from Chris Flood",
-  "translated_at": "2026-07-22T04:20:42.246878+00:00",
-  "translated_markdown": "# クリス・フラッドによる資金調達ガイド\n\n形式：記事\n\n詳細\n\n著者が環境正義の活動に対する資金支援を拡大させた成功体験に基づき、動物保護団体に向けた戦略的なアドバイスや具体的な資金調達先情報を提供します。\n\nURL[https://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM](https://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM)\n\nURL [https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN](https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN)\n",
-  "translated_text": "クリス・フラッドによる資金調達ガイド\n形式：記事\n詳細\n著者が環境正義の活動に対する資金支援を拡大させた成功体験に基づき、動物保護団体に向けた戦略的なアドバイスや具体的な資金調達先情報を提供します。\nURLhttps://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM\nURL https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN",
+  "translated_at": "2026-12-02T22:31:56.720409+00:00",
+  "translated_markdown": "# クリス・フラッドによる資金調達ガイド\n\n形式：記事\n\n表紙\n\n![image](https://assets.super.so/859efb58-1a88-4b95-b922-9e137bc700aa/images/825caaaa-eb4d-491b-8eea-0d46543eb7b9/hive-cover-article.svg)\n\n詳細\n\n著者が環境正義の活動に対する資金支援を拡大させた成功体験に基づき、動物保護団体に向けた戦略的なアドバイスや具体的な資金調達先情報を提供します。\n\nURL[https://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM](https://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM)\n\nURL [https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN](https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN)\n",
+  "translated_text": "クリス・フラッドによる資金調達ガイド\n形式：記事\n表紙\n詳細\n著者が環境正義の活動に対する資金支援を拡大させた成功体験に基づき、動物保護団体に向けた戦略的なアドバイスや具体的な資金調達先情報を提供します。\nURLhttps://1drv.ms/w/s!Avsx1_U15N3ljntlRZB_-5ght432?e=haseuM\nURL https://onedrive.live.com/:w:/g/personal/E5DDE435F5D731FB/s!Avsx1_U15N3ljntlRZB_-5ght432?resid=E5DDE435F5D731FB!1915&ithint=file%2Cdocx&e=haseuM&migratedtospo=true&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3cvcyFBdnN4MV9VMTVOM2xqbnRsUlpCXy01Z2h0NDMyP2U9aGFzZXVN",
   "translator": "deepl",
   "url": "https://resources.joinhive.org/library/fundraising/fundraising-guide-from-chris-flood"
 }
