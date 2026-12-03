@@ -7,10 +7,10 @@
     "synced_hash": "d98fe39cbb238737cc43d1a6998a6951f73c62c8120205effbbe46dca15be058"
   },
   "review": {
-    "notes": "",
-    "reviewed_at": null,
-    "reviewer": null,
-    "status": "unreviewed"
+    "status": "reviewed",
+    "reviewed_at": "2026-12-03T19:09:30.699293+00:00",
+    "reviewer": "claude",
+    "notes": "no issues found"
   },
   "schema_version": 6,
   "source_markdown": "# Chris Flood\n\nTagsFirst-time fundraisersCan discuss any fundraising topicFundraising strategy\n\nCan help with\n\nCan advise individually pro-bono and on behalf of his organisation.\n\nEmail[cdflood@outlook.com](mailto:mailto:cdflood@outlook.com)\n",
