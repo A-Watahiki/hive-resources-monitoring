@@ -7,10 +7,10 @@
     "synced_hash": "a8e3c39f2605c7629af3412e03497cb012c1a86a885f684606c2abd0bafcf272"
   },
   "review": {
-    "notes": "",
-    "reviewed_at": null,
-    "reviewer": null,
-    "status": "unreviewed"
+    "status": "reviewed",
+    "reviewed_at": "2026-12-04T19:08:46.507473+00:00",
+    "reviewer": "claude",
+    "notes": "no issues found"
   },
   "schema_version": 6,
   "source_markdown": "# NextAfter Institute\n\nFormatCourse\n\nCover\n\n![image](https://assets.super.so/859efb58-1a88-4b95-b922-9e137bc700aa/images/24fb567f-380c-4256-90a2-c7c3bee7fbb0/hive-cover-course.svg)\n\nDetails\n\n(Paid) Online fundraising courses to equip you with research-proven strategies, tactics, and skills to help you grow online donations and revenue.\n\nURL[https://courses.nextafter.com/](https://courses.nextafter.com/)\n\nURL [https://courses.nextafter.com/](https://courses.nextafter.com/)\n",
