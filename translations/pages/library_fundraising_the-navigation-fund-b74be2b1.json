@@ -3,14 +3,14 @@
   "notion": {
     "page_id": "3a2383bb-2c1b-8178-bebd-d535acb72c18",
     "render_version": 5,
-    "synced_at": "2026-12-02T22:39:46.458928+00:00",
-    "synced_hash": null
+    "synced_at": "2026-12-05T08:58:30.473765+00:00",
+    "synced_hash": "b92558f53eb455d09f62ef9ee4328ce6ea9022c293e12087ecc5256e21661c09"
   },
   "review": {
-    "status": "fixed",
+    "notes": "fixed Focus field label and multiple terminology bugs (フォーカス→重点分野, 能力開発/能力構築→能力強化, 体系的な変革→構造的な変革, ケージフリーな働き方→ケージフリーの取り組み, ムーブメントの構築→運動の構築)",
     "reviewed_at": "2026-12-04T19:08:46.507473+00:00",
     "reviewer": "claude",
-    "notes": "fixed Focus field label and multiple terminology bugs (フォーカス→重点分野, 能力開発/能力構築→能力強化, 体系的な変革→構造的な変革, ケージフリーな働き方→ケージフリーの取り組み, ムーブメントの構築→運動の構築)"
+    "status": "fixed"
   },
   "schema_version": 6,
   "source_markdown": "# The Navigation Fund\n\nStatusActive\n\nFocusMovement buildingCapacity buildingSystemic changeCage-free workEffective giving\n\nURL[https://www.navigation.org/grants/farm-animal-welfare](https://www.navigation.org/grants/farm-animal-welfare)\n\nGrant size in USD (if applicable)\n\nGrant cycle\n\nHow to applyBy Invitation Only\n\nWhat you need to know\n\nGrant applications are by invitation only. If your work fits their Farm Animal Welfare strategy, you can introduce yourself through their 'Introduce Yourself' form ([https://www.navigation.org/grants/farm-animal-welfare/introduce-yourself](https://www.navigation.org/grants/farm-animal-welfare/introduce-yourself)). It is not a funding application; submissions are reviewed once a quarter, and they don't reply to every one. Three grant cycles a year: Q2 (March–June), Q3 (July–September) and Q4 (October–December), with most grants made in Q2 and Q3; they occasionally consider time-sensitive proposals outside these cycles. Funding priorities: institutional impact, movement power (including policy and electoral capacity), reaching critical audiences (youth, elites), capacity building, new funding, and innovation. Deployed $24M for farm animal welfare in 2025. Some donor guides list Navigation 'Cage-Free' and 'Europe' funds: on Navigation's site these are donation options within the Farm Animal Welfare program, and we found no separate way to apply to them (as of Nov 2026).\n\nWhere they post updates\n\nResources: [https://www.navigation.org/resources](https://www.navigation.org/resources)\n\nLast checkedNovember 30, 2026\n\nChecked byMegan\n",
