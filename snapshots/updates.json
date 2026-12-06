@@ -4,20 +4,6 @@
       "added": [],
       "changed": [
         {
-          "diff": "--- before\n+++ after\n@@ -30,4 +30,13 @@\n www.knowyourelephants.com\n Paid\n+Hayley Cooper\n+Holistic career clarity (affordable rates)\n+www.wilddreamscoaching.com\n+Paid\n+Heidi Quine (The Second Question Coaching)\n+Leadership and executive coaching for purpose-driven leaders, particularly women in animal advocacy, conservation and the non-profit sector. Areas of focus include cross-cultural leadership, leadership transitions, navigating organisational change, building healthy team cultures and sustainable leadership.\n+www.thesecondquestioncoaching.com\n+Paid\n+Free\n Katie Glass\n Women and non-binary\n@@ -38,8 +47,4 @@\n www.peprglobal.org\n Free\n-Paid\n-Vadivu Govind (Inner Wealth)\n-Positive, compassionate, deep-impact leadership; workplace wellbeing\n-innerwealth.global\n Paid\n Ronan Kennedy\n@@ -52,10 +57,10 @@\n www.scarletspark.org\n Free\n-Hayley Cooper\n-Holistic career clarity (affordable rates)\n-www.wilddreamscoaching.com\n-Paid\n Sofia Balderson\n Early stage founders/leaders, new managers\n www.sofiabalderson.com\n Paid\n+Vadivu Govind (Inner Wealth)\n+Positive, compassionate, deep-impact leadership; workplace wellbeing\n+innerwealth.global\n+Paid",
-          "diff_lines_omitted": 0,
-          "title": "Executive coaches",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/building-organisations/executive-coaches"
-        }
-      ],
-      "detected_at": "2026-11-18T06:47:09.390597+00:00",
-      "removed": []
-    },
-    {
-      "added": [],
-      "changed": [
-        {
           "diff": "--- before\n+++ after\n@@ -27,8 +27,12 @@\n . For incubated charities only: you need to apply and be accepted into the Incubation Program to be eligible for this funding, and this usually means building from an AIM-researched idea, as they are less excited about existing ideas.\n Where they post updates\n-Sign up to their newsletter at\n+Newsletter:\n ambitiousimpact.com\n-and follow them on LinkedIn and\n-https://ambitiousimpact.substack.com/\n+; Substack: h\n+ttps://ambitiousimpact.substack.com/\n+; LinkedIn:\n+https://www.linkedin.com/company/ambitiousimpact/posts/\n+; EA Forum:\n+https://forum.effectivealtruism.org/users/ambitious-impact?from=search_autocomplete\n Last checked\n October 29, 2026",
           "diff_lines_omitted": 0,
           "title": "AIM (Ambitious Impact) – Charity Entrepreneurship Incubation Program",
@@ -298,6 +284,20 @@
           "url": "https://resources.joinhive.org/415b661e7924818690b9e6b93ffc8436"
         }
       ]
+    },
+    {
+      "added": [],
+      "changed": [
+        {
+          "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n A robust earning to give ecosystem is better for EA\n@@ -12,4 +12,5 @@\n Format\n Article\n+Cover\n Details\n URL",
+          "diff_lines_omitted": 0,
+          "title": "A robust earning to give ecosystem is better for EA",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/fundraising/a-robust-earning-to-give-ecosystem-is-better-for-ea"
+        }
+      ],
+      "detected_at": "2026-12-06T06:47:46.750178+00:00",
+      "removed": []
     }
   ]
 }
