@@ -4,27 +4,6 @@
       "added": [],
       "changed": [
         {
-          "diff": "--- before\n+++ after\n@@ -27,8 +27,12 @@\n . For incubated charities only: you need to apply and be accepted into the Incubation Program to be eligible for this funding, and this usually means building from an AIM-researched idea, as they are less excited about existing ideas.\n Where they post updates\n-Sign up to their newsletter at\n+Newsletter:\n ambitiousimpact.com\n-and follow them on LinkedIn and\n-https://ambitiousimpact.substack.com/\n+; Substack: h\n+ttps://ambitiousimpact.substack.com/\n+; LinkedIn:\n+https://www.linkedin.com/company/ambitiousimpact/posts/\n+; EA Forum:\n+https://forum.effectivealtruism.org/users/ambitious-impact?from=search_autocomplete\n Last checked\n October 29, 2026",
-          "diff_lines_omitted": 0,
-          "title": "AIM (Ambitious Impact) – Charity Entrepreneurship Incubation Program",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/fundraising/charity-entrepreneurship-seed-fund"
-        },
-        {
-          "diff": "--- before\n+++ after\n@@ -29,6 +29,7 @@\n Regranting fund for mainly grassroots projects in Asia shifting diets or menus toward plant-based food (e.g. leafleting, food sampling, restaurant partnerships). Favours Global Majority and marginalized groups, women- and gender-minority-led groups, and less-supported regions; local languages accepted. Rounds ran in 2023, 2024 and 2026 (2026 round: $500–$5,000, closed 30 Jun 2026). No next round announced as of Oct 2026.\n Where they post updates\n-Follow them on LinkedIn\n+LinkedIn\n https://www.linkedin.com/company/animal-alliance-asia/\n+Website:\n Last checked\n October 29, 2026",
-          "diff_lines_omitted": 0,
-          "title": "Animal Alliance Asia – ReRoot Asia Fund",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/fundraising/grants-and-foundations/animal-alliance-asia-reroot-asia-fund"
-        }
-      ],
-      "detected_at": "2026-11-19T06:48:39.751229+00:00",
-      "removed": []
-    },
-    {
-      "added": [],
-      "changed": [
-        {
           "diff": "--- before\n+++ after\n@@ -501,5 +501,5 @@\n 🐓\n All Conferences\n-9\n+10\n views\n 🐓\n@@ -507,4 +507,6 @@\n 🐓\n Calendar\n+🐓\n+Timeline\n 🐓\n Alt Protein",
           "diff_lines_omitted": 0,
           "title": "Conferences Database: Farmed Animal Advocacy",
@@ -297,6 +276,27 @@
         }
       ],
       "detected_at": "2026-12-06T06:47:46.750178+00:00",
+      "removed": []
+    },
+    {
+      "added": [],
+      "changed": [
+        {
+          "diff": "--- before\n+++ after\n@@ -10,5 +10,5 @@\n Conferences Database: Farmed Animal Advocacy\n We made this database because we received requests to show all the major conferences in once place with notes on who the conference is for and links to past talks. We hope it will help you decide which ones are worth going to for you!\n-(Last updated June 2026)\n+(Last updated December 2026)\n 📣\n Find this database useful?\n@@ -549,5 +549,11 @@\n Africa\n Animal & Vegan Advocacy (AVA)\n-www.avasummit.com\n+www.avainternational.org\n+US\n+Mexico\n+South Africa\n+Turkey\n+Hong Kong\n+Costa Rica\n Animal Advocacy\n Leadership\n@@ -557,6 +563,17 @@\n Effective Altruism\n Legal\n-This event gathers animal advocates, activists, and leaders from across the globe to drive forward systemic change for farmed animals across the continent. It is regularly held in Africa, Asia, Latin America, and North America.\n-If you’re looking to connect with local and international leaders in animal advocacy, participate in panels, workshops, and discussions that address the future of farmed animal advocacy, gain actionable insights and tools to advance your work and create lasting change for animals, this summit is the place to be.\n+Africa\n+Asia\n+Latin America\n+Europe\n+AVA session recordings\n+AVA International runs events for farmed animal advocates around the world. Summits are multi-day conferences with talks, workshops and networking. Academies are skills training you apply to join. AVAx events are national conferences led by local organizers.\n+2027 events:\n+• AVA Academy South Africa: early March, Cape Town\n+• AVAx San Francisco: March 18-19, San Francisco\n+• AVA Summit México: April 15-18, Mexico City\n+• AVA Summit Türkiye: July (dates TBC), Istanbul\n+• AVA Summit Asia: October/November (dates TBC), Hong Kong SAR. Includes Grantee Day, a closed meeting for funders and prospective grantees\n+• AVA Academy Costa Rica: November (dates TBC)\n Animal Advocacy Conference Asia\n www.animalallianceasia.org",
+          "diff_lines_omitted": 0,
+          "title": "Conferences Database: Farmed Animal Advocacy",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/conferences"
+        },
+        {
+          "diff": "--- before\n+++ after\n@@ -13,10 +13,6 @@\n Pro-Animal Conferences Database\n A comprehensive database of conferences to help animals.\n-Last Updated: March 7, 2024\n-Want to request a change?\n-Submit a resource here\n-or email us at\n-hello@joinhive.org\n-.\n+Last Updated: December 29, 2026\n+Want to request a change? Submit a resource here: https://tally.so/r/mBXDMN or email us at hello@joinhive.org.\n 🐓\n All Conferences\n@@ -69,5 +65,11 @@\n Africa\n Animal & Vegan Advocacy (AVA)\n-www.avasummit.com\n+www.avainternational.org\n+US\n+Mexico\n+South Africa\n+Turkey\n+Hong Kong\n+Costa Rica\n Animal Advocacy\n Leadership\n@@ -77,6 +79,17 @@\n Effective Altruism\n Legal\n-This event gathers animal advocates, activists, and leaders from across the globe to drive forward systemic change for farmed animals across the continent. It is regularly held in Africa, Asia, Latin America, and North America.\n-If you’re looking to connect with local and international leaders in animal advocacy, participate in panels, workshops, and discussions that address the future of farmed animal advocacy, gain actionable insights and tools to advance your work and create lasting change for animals, this summit is the place to be.\n+Africa\n+Asia\n+Latin America\n+Europe\n+AVA session recordings\n+AVA International runs events for farmed animal advocates around the world. Summits are multi-day conferences with talks, workshops and networking. Academies are skills training you apply to join. AVAx events are national conferences led by local organizers.\n+2027 events:\n+• AVA Academy South Africa: early March, Cape Town\n+• AVAx San Francisco: March 18-19, San Francisco\n+• AVA Summit México: April 15-18, Mexico City\n+• AVA Summit Türkiye: July (dates TBC), Istanbul\n+• AVA Summit Asia: October/November (dates TBC), Hong Kong SAR. Includes Grantee Day, a closed meeting for funders and prospective grantees\n+• AVA Academy Costa Rica: November (dates TBC)\n Animal Advocacy Conference Asia\n www.animalallianceasia.org",
+          "diff_lines_omitted": 0,
+          "title": "Pro-Animal Conferences Database",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/conferences/pro-animal-conferences-database?v=e807a74183814721990570dfa1ee93a1"
+        }
+      ],
+      "detected_at": "2026-12-30T05:44:17.209621+00:00",
       "removed": []
     }
   ]
