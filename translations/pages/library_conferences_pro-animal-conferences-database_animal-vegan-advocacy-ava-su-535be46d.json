@@ -6,10 +6,10 @@
     "synced_hash": null
   },
   "review": {
-    "notes": "",
-    "reviewed_at": null,
-    "reviewer": null,
-    "status": "unreviewed"
+    "status": "fixed",
+    "reviewed_at": "2026-12-31T19:08:30.037794+00:00",
+    "reviewer": "claude",
+    "notes": "aligned Alt Protein terminology with established convention (代替タンパク源→代替タンパク質)"
   },
   "schema_version": 6,
   "source_markdown": "# Animal & Vegan Advocacy (AVA)\n\nCity\n\nCountryUSMexicoSouth AfricaTurkeyHong KongCosta Rica\n\nDate TBD\n\nDescription\n\nAVA International runs events for farmed animal advocates around the world. Summits are multi-day conferences with talks, workshops and networking. Academies are skills training you apply to join. AVAx events are national conferences led by local organizers. 2027 events: • AVA Academy South Africa: early March, Cape Town • AVAx San Francisco: March 18-19, San Francisco • AVA Summit México: April 15-18, Mexico City • AVA Summit Türkiye: July (dates TBC), Istanbul • AVA Summit Asia: October/November (dates TBC), Hong Kong SAR. Includes Grantee Day, a closed meeting for funders and prospective grantees • AVA Academy Costa Rica: November (dates TBC)\n\nPast talks and takeaways\n\n[AVA session recordings](https://www.youtube.com/@AVAIntl)\n\nTopicAnimal AdvocacyLeadershipFundraisingAlt ProteinAquatic AnimalsEffective AltruismLegalAfricaAsiaLatin AmericaEurope\n\nVirtual Option?\n\nWebsite[https://www.avainternational.org/upcoming-events-menu](https://www.avainternational.org/upcoming-events-menu)\n",
@@ -17,8 +17,8 @@
   "target_lang": "JA",
   "title": "Animal & Vegan Advocacy (AVA)",
   "translated_at": "2026-12-31T07:47:19.636644+00:00",
-  "translated_markdown": "# アニマル＆ヴィーガン・アドボカシー（AVA）\n\n都市\n\n国名：米国、メキシコ、南アフリカ、トルコ、香港、コスタリカ\n\n日程は未定\n\n説明\n\nAVA Internationalは、世界中の家畜の権利擁護者を対象としたイベントを主催しています。「サミット」は、講演、ワークショップ、ネットワーキングが行われる数日間にわたる会議です。「アカデミー」は、参加申請が必要なスキル研修です。「AVAx」イベントは、現地の主催者によって運営される国内会議です。 2027年のイベント： • AVAアカデミー・南アフリカ：3月上旬、ケープタウン • AVAxサンフランシスコ：3月18日～19日、サンフランシスコ • AVAサミット・メキシコ：4月15日～18日、メキシコシティ • AVAサミット・トルコ：7月（日程未定）、イスタンブール • AVAサミット・アジア：10月／11月（日程未定）、香港特別行政区。資金提供者と助成対象候補者向けの非公開会議「グランティー・デイ」を含む • AVAアカデミー・コスタリカ：11月（日程未定）\n\n過去の講演と主なポイント\n\n[AVAセッションの録画](https://www.youtube.com/@AVAIntl)\n\nトピック 動物保護 リーダーシップ 資金調達 代替タンパク源 水生動物 効果的利他主義 法律 アフリカ アジア ラテンアメリカ ヨーロッパ\n\nバーチャル・オプション？\n\nウェブサイト[https://www.avainternational.org/upcoming-events-menu](https://www.avainternational.org/upcoming-events-menu)\n",
-  "translated_text": "アニマル＆ヴィーガン・アドボカシー（AVA）\n都市\n国名：米国、メキシコ、南アフリカ、トルコ、香港、コスタリカ\n日程は未定\n説明\nAVA Internationalは、世界中の家畜の権利擁護者を対象としたイベントを主催しています。「サミット」は、講演、ワークショップ、ネットワーキングが行われる数日間にわたる会議です。「アカデミー」は、参加申請が必要なスキル研修です。「AVAx」イベントは、現地の主催者によって運営される国内会議です。 2027年のイベント： • AVAアカデミー・南アフリカ：3月上旬、ケープタウン • AVAxサンフランシスコ：3月18日～19日、サンフランシスコ • AVAサミット・メキシコ：4月15日～18日、メキシコシティ • AVAサミット・トルコ：7月（日程未定）、イスタンブール • AVAサミット・アジア：10月／11月（日程未定）、香港特別行政区。資金提供者と助成対象候補者向けの非公開会議「グランティー・デイ」を含む • AVAアカデミー・コスタリカ：11月（日程未定）\n過去の講演と主なポイント\nAVAセッションの録画\nトピック 動物保護 リーダーシップ 資金調達 代替タンパク源 水生動物 効果的利他主義 法律 アフリカ アジア ラテンアメリカ ヨーロッパ\nバーチャル・オプション？\nウェブサイトhttps://www.avainternational.org/upcoming-events-menu",
+  "translated_markdown": "# アニマル＆ヴィーガン・アドボカシー（AVA）\n\n都市\n\n国名：米国、メキシコ、南アフリカ、トルコ、香港、コスタリカ\n\n日程は未定\n\n説明\n\nAVA Internationalは、世界中の家畜の権利擁護者を対象としたイベントを主催しています。「サミット」は、講演、ワークショップ、ネットワーキングが行われる数日間にわたる会議です。「アカデミー」は、参加申請が必要なスキル研修です。「AVAx」イベントは、現地の主催者によって運営される国内会議です。 2027年のイベント： • AVAアカデミー・南アフリカ：3月上旬、ケープタウン • AVAxサンフランシスコ：3月18日～19日、サンフランシスコ • AVAサミット・メキシコ：4月15日～18日、メキシコシティ • AVAサミット・トルコ：7月（日程未定）、イスタンブール • AVAサミット・アジア：10月／11月（日程未定）、香港特別行政区。資金提供者と助成対象候補者向けの非公開会議「グランティー・デイ」を含む • AVAアカデミー・コスタリカ：11月（日程未定）\n\n過去の講演と主なポイント\n\n[AVAセッションの録画](https://www.youtube.com/@AVAIntl)\n\nトピック 動物保護 リーダーシップ 資金調達 代替タンパク質 水生動物 効果的利他主義 法律 アフリカ アジア ラテンアメリカ ヨーロッパ\n\nバーチャル・オプション？\n\nウェブサイト[https://www.avainternational.org/upcoming-events-menu](https://www.avainternational.org/upcoming-events-menu)\n",
+  "translated_text": "アニマル＆ヴィーガン・アドボカシー（AVA）\n都市\n国名：米国、メキシコ、南アフリカ、トルコ、香港、コスタリカ\n日程は未定\n説明\nAVA Internationalは、世界中の家畜の権利擁護者を対象としたイベントを主催しています。「サミット」は、講演、ワークショップ、ネットワーキングが行われる数日間にわたる会議です。「アカデミー」は、参加申請が必要なスキル研修です。「AVAx」イベントは、現地の主催者によって運営される国内会議です。 2027年のイベント： • AVAアカデミー・南アフリカ：3月上旬、ケープタウン • AVAxサンフランシスコ：3月18日～19日、サンフランシスコ • AVAサミット・メキシコ：4月15日～18日、メキシコシティ • AVAサミット・トルコ：7月（日程未定）、イスタンブール • AVAサミット・アジア：10月／11月（日程未定）、香港特別行政区。資金提供者と助成対象候補者向けの非公開会議「グランティー・デイ」を含む • AVAアカデミー・コスタリカ：11月（日程未定）\n過去の講演と主なポイント\nAVAセッションの録画\nトピック 動物保護 リーダーシップ 資金調達 代替タンパク質 水生動物 効果的利他主義 法律 アフリカ アジア ラテンアメリカ ヨーロッパ\nバーチャル・オプション？\nウェブサイトhttps://www.avainternational.org/upcoming-events-menu",
   "translator": "deepl",
   "url": "https://resources.joinhive.org/library/conferences/pro-animal-conferences-database/animal-vegan-advocacy-ava-summit-africa"
 }
