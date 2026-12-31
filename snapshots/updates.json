@@ -4,48 +4,6 @@
       "added": [],
       "changed": [
         {
-          "diff": "--- before\n+++ after\n@@ -501,5 +501,5 @@\n 🐓\n All Conferences\n-9\n+10\n views\n 🐓\n@@ -507,4 +507,6 @@\n 🐓\n Calendar\n+🐓\n+Timeline\n 🐓\n Alt Protein",
-          "diff_lines_omitted": 0,
-          "title": "Conferences Database: Farmed Animal Advocacy",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/conferences"
-        },
-        {
-          "diff": "--- before\n+++ after\n@@ -21,5 +21,5 @@\n 🐓\n All Conferences\n-9\n+10\n views\n 🐓\n@@ -27,4 +27,6 @@\n 🐓\n Calendar\n+🐓\n+Timeline\n 🐓\n Alt Protein",
-          "diff_lines_omitted": 0,
-          "title": "Pro-Animal Conferences Database",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/conferences/pro-animal-conferences-database?v=e807a74183814721990570dfa1ee93a1"
-        },
-        {
-          "diff": "--- before\n+++ after\n@@ -27,5 +27,6 @@\n Funds research across a variety of disciplines and methods that has clear potential to benefit animals, either directly or through effecting systems-level change. The 2026 round ran 10 Apr – 10 Jul and has closed. Applicants must be US-based public or private entities; individuals can't apply. Canadian public universities and public bodies can apply only if the research can improve animal welfare in the US. Farm animal welfare grants are capped at $75k.\n Where they post updates\n-Suggest subscribing to their newsletter on their website\n+Sign up for updates on their website:\n+https://www.aspcapro.org/grant/2025/03/17/2026-aspca-research-grants\n Last checked\n October 29, 2026",
-          "diff_lines_omitted": 0,
-          "title": "ASPCA Research Grants",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/fundraising/aspca-research-grants"
-        },
-        {
-          "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n Fundraising Training Series (multiple videos)\n@@ -12,4 +12,5 @@\n Format\n Webinar\n+Cover\n Details\n URL",
-          "diff_lines_omitted": 0,
-          "title": "Fundraising Training Series (multiple videos)",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/fundraising/fundraising-training-series-multiple-videos"
-        },
-        {
-          "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n Nonprofit Tech for Good\n@@ -12,4 +12,5 @@\n Format\n Resource collection\n+Cover\n Details\n A website for digital fundraising professionals, covering topics like how to optimise your website for fundraising and running digital campaigns.",
-          "diff_lines_omitted": 0,
-          "title": "Nonprofit Tech for Good",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/fundraising/nonprofit-tech-for-good"
-        }
-      ],
-      "detected_at": "2026-11-20T06:36:50.995435+00:00",
-      "removed": []
-    },
-    {
-      "added": [],
-      "changed": [
-        {
           "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n Give Momentum\n@@ -12,4 +12,5 @@\n Format\n Resource collection\n+Cover\n Details\n “[…] we're creating tools designed around the way charities want to communicate with their donors, so they can spend more time on what matters”",
           "diff_lines_omitted": 0,
           "title": "Give Momentum",
@@ -297,6 +255,20 @@
         }
       ],
       "detected_at": "2026-12-30T05:44:17.209621+00:00",
+      "removed": []
+    },
+    {
+      "added": [],
+      "changed": [
+        {
+          "diff": "--- before\n+++ after\n@@ -15,9 +15,22 @@\n City\n Country\n+US\n+Mexico\n+South Africa\n+Turkey\n+Hong Kong\n+Costa Rica\n Date TBD\n Description\n-This event gathers animal advocates, activists, and leaders from across the globe to drive forward systemic change for farmed animals across the continent. It is regularly held in Africa, Asia, Latin America, and North America.\n-If you’re looking to connect with local and international leaders in animal advocacy, participate in panels, workshops, and discussions that address the future of farmed animal advocacy, gain actionable insights and tools to advance your work and create lasting change for animals, this summit is the place to be.\n+AVA International runs events for farmed animal advocates around the world. Summits are multi-day conferences with talks, workshops and networking. Academies are skills training you apply to join. AVAx events are national conferences led by local organizers.\n+2027 events:\n+• AVA Academy South Africa: early March, Cape Town\n+• AVAx San Francisco: March 18-19, San Francisco\n+• AVA Summit México: April 15-18, Mexico City\n+• AVA Summit Türkiye: July (dates TBC), Istanbul\n+• AVA Summit Asia: October/November (dates TBC), Hong Kong SAR. Includes Grantee Day, a closed meeting for funders and prospective grantees\n+• AVA Academy Costa Rica: November (dates TBC)\n Past talks and takeaways\n+AVA session recordings\n Topic\n Animal Advocacy\n@@ -28,5 +41,9 @@\n Effective Altruism\n Legal\n+Africa\n+Asia\n+Latin America\n+Europe\n Virtual Option?\n Website\n-https://www.avasummit.com/\n+https://www.avainternational.org/upcoming-events-menu",
+          "diff_lines_omitted": 0,
+          "title": "Animal & Vegan Advocacy (AVA)",
+          "translation_pending": true,
+          "url": "https://resources.joinhive.org/library/conferences/pro-animal-conferences-database/animal-vegan-advocacy-ava-summit-africa"
+        }
+      ],
+      "detected_at": "2026-12-31T05:45:57.266700+00:00",
       "removed": []
     }
   ]
