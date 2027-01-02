@@ -4,20 +4,6 @@
       "added": [],
       "changed": [
         {
-          "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n Give Momentum\n@@ -12,4 +12,5 @@\n Format\n Resource collection\n+Cover\n Details\n “[…] we're creating tools designed around the way charities want to communicate with their donors, so they can spend more time on what matters”",
-          "diff_lines_omitted": 0,
-          "title": "Give Momentum",
-          "translation_pending": true,
-          "url": "https://resources.joinhive.org/library/fundraising/give-momentum"
-        }
-      ],
-      "detected_at": "2026-11-21T06:28:12.674005+00:00",
-      "removed": []
-    },
-    {
-      "added": [],
-      "changed": [
-        {
           "diff": "--- before\n+++ after\n@@ -6,5 +6,5 @@\n /\n 💰\n-Fundraising Guide\n+Hive’s Fundraising Guide for Farmed Animal Advocacy\n /\n AMA with Rick Holland (on the Hive Slack)\n@@ -12,4 +12,5 @@\n Format\n Article\n+Cover\n Details\n Fundraising expert Rick Holland answered the community questions about fundraising on the Hive Slack.",
           "diff_lines_omitted": 0,
           "title": "AMA with Rick Holland (on the Hive Slack)",
@@ -269,6 +255,34 @@
         }
       ],
       "detected_at": "2026-12-31T05:45:57.266700+00:00",
+      "removed": []
+    },
+    {
+      "added": [],
+      "changed": [
+        {
+          "diff": "--- before\n+++ after\n@@ -24,7 +24,4 @@\n 🐣\n Te damos boas-vindas à Comunidade Hive!\n-Want to get involved?\n-🙋\n-Slack Volunteer Roles\n Like the slack? 👉\n Leave a testimonial\n@@ -37,4 +34,6 @@\n This toggle is hidden in Super because it has a brown background color — please keep it that way!\n 🙋\n+Slack Volunteer Roles\n+🙋\n Slack Volunteer Roles (see new page!)\n WELCOME to the Hive Community!  (see new page)",
+          "diff_lines_omitted": 0,
+          "title": "Hive Community Homepage",
+          "translation_pending": false,
+          "url": "https://resources.joinhive.org/"
+        },
+        {
+          "diff": "--- before\n+++ after\n@@ -22,4 +22,2 @@\n 🕊️\n Onboarding Team Volunteer Role\n-🦾\n-Generalist Volunteer",
+          "diff_lines_omitted": 0,
+          "title": "Slack Volunteer Roles",
+          "translation_pending": false,
+          "url": "https://resources.joinhive.org/volunteer"
+        },
+        {
+          "diff": "--- before\n+++ after\n@@ -65,6 +65,2 @@\n ⭐\n Channels Guide\n-Get Involved\n-We are always in search of people to help keep our community healthy and productive.\n-🙋\n-Slack Volunteer Roles",
+          "diff_lines_omitted": 0,
+          "title": "Welcome to the Hive Community!",
+          "translation_pending": false,
+          "url": "https://resources.joinhive.org/welcome"
+        }
+      ],
+      "detected_at": "2027-01-02T05:34:31.491544+00:00",
       "removed": []
     }
   ]
